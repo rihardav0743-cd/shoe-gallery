@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shoe Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">👟</div>
+        <div>
+          <div class="title">My Shoe Store</div>
+          <div class="subtitle">Browse styles — photos only</div>
+        </div>
+      </div>
+
+      <div class="searchwrap">
+        <input id="search" type="search" placeholder="Search: brand, model, color…" />
+        <select id="sort">
+          <option value="featured">Sort: Featured</option>
+          <option value="name_asc">Name A → Z</option>
+          <option value="name_desc">Name Z → A</option>
+          <option value="newest">Newest</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="filters">
+        <div class="filtersHeader">
+          <h2>Filters</h2>
+          <button id="clear" class="btn subtle">Clear</button>
+        </div>
+
+        <div class="filterGroup">
+          <h3>Brand</h3>
+          <div id="filter-brand" class="chips"></div>
+        </div>
+
+        <div class="filterGroup">
+          <h3>Type</h3>
+          <div id="filter-type" class="chips"></div>
+        </div>
+
+        <div class="filterGroup">
+          <h3>Color</h3>
+          <div id="filter-color" class="chips"></div>
+        </div>
+
+        <div class="filterGroup">
+          <h3>Gender</h3>
+          <div id="filter-gender" class="chips"></div>
+        </div>
+
+        <div class="filterGroup">
+          <h3>Sizes (optional)</h3>
+          <div class="row">
+            <input id="sizeMin" inputmode="numeric" placeholder="Min" />
+            <input id="sizeMax" inputmode="numeric" placeholder="Max" />
+          </div>
+          <div class="hint">Leave blank if you don’t want size filtering.</div>
+        </div>
+      </aside>
+
+      <section class="content">
+        <div class="stats">
+          <span id="count">0</span> shoes
+        </div>
+        <div id="grid" class="grid"></div>
+      </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <div class="lightboxInner" role="dialog" aria-modal="true">
+        <button id="closeLightbox" class="btn">Close</button>
+        <img id="lightboxImg" alt="" />
+        <div id="lightboxMeta" class="lightboxMeta"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

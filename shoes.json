@@ -1,0 +1,41 @@
+[
+  {
+    "id": "air-max-01",
+    "name": "Air Max 90 - White/Blue",
+    "brand": "Nike",
+    "type": "Sneakers",
+    "color": "White",
+    "gender": "Men",
+    "sizes": [8, 9, 10, 11],
+    "featured": true,
+    "added": "2026-01-10",
+    "image": "images/airmax90.jpg",
+    "tags": ["running", "retro"]
+  },
+  {
+    "id": "classic-boot-01",
+    "name": "Classic Leather Boot - Brown",
+    "brand": "Timberland",
+    "type": "Boots",
+    "color": "Brown",
+    "gender": "Unisex",
+    "sizes": [7, 8, 9, 10, 11, 12],
+    "featured": false,
+    "added": "2026-01-05",
+    "image": "images/boot-brown.jpg",
+    "tags": ["leather", "outdoor"]
+  },
+  {
+    "id": "heels-01",
+    "name": "Elegant Heel - Black",
+    "brand": "Aldo",
+    "type": "Heels",
+    "color": "Black",
+    "gender": "Women",
+    "sizes": [6, 7, 8, 9],
+    "featured": true,
+    "added": "2026-01-12",
+    "image": "images/heel-black.jpg",
+    "tags": ["formal"]
+  }
+]
